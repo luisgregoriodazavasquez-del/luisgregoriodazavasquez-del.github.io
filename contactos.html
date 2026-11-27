@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Mi proyecto</title>
+    <link rel="stylesheet" href="principal.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <div class="logo">
+            <img src="png-transparent-fleur-logo.png" alt="Logo de la empresa">
+            <h2>Contactanos</h2>
+        </div>
+
+        <nav class="navegacion">
+            <a href="inicio.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contactos.html" class="activo">Contactos</a>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <form class="formulario-contacto">
+            <h2>Formulario para Contactanos</h2>
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" placeholder="ejemplo@gmail.com" required>
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" placeholder="Escribe tu teléfono">
+
+            <label for="nacimiento">Fecha de nacimiento:</label>
+            <input type="date" id="nacimiento">
+
+            <label for="fecha-contacto">Fecha de contacto:</label>
+            <input type="date" id="fecha-contacto">
+
+            <label for="hora-contacto">Hora de contacto:</label>
+            <input type="time" id="hora-contacto">
+
+            <label for="pais">País:</label>
+            <select id="pais">
+                <option value="">Selecciona tu país</option>
+                <option value="republica-dominicana">República Dominicana</option>
+                <option value="puerto-rico">Puerto Rico</option>
+            </select>
+
+            <label for="motivo">Motivo del contacto:</label>
+            <select id="motivo">
+                <option value="">Selecciona un motivo</option>
+                <option value="consulta">Consulta</option>
+            </select>
+
+            <label for="genero">Género:</label>
+            <select id="genero">
+                <option value="masculino">Masculino</option>
+                <option value="femenino">Femenino</option>
+            </select>
+
+            <label for="asunto">Asunto:</label>
+            <input type="text" id="asunto" placeholder="Escribe el asunto">
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea>
+
+            <label class="terminos">
+                <input type="checkbox" style="width: auto;">
+                Acepto los términos y condiciones
+            </label>
+
+            <button type="submit">Enviar formulario</button>
+            <button type="reset" style="background-color: #3498db; margin-top: 10px;">Limpiar formulario</button>
+        </form>
+    </main>
+ <section class="contacto-seccion">
+        <h2>Contacto</h2>
+        <p>Correo: imanolmartinez140@gmail.com</p>
+        <p>Teléfono: 829-660-9693</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Mi proyecto. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

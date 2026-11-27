@@ -1,0 +1,351 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Encabezado */
+.encabezado {
+    background-color: #333;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 40px;
+}
+
+.logo h2 {
+    font-size: 1.2em;
+}
+
+.navegacion a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.95em;
+}
+
+.navegacion a.activo {
+    color: #5bc0de;
+    font-weight: bold;
+}
+
+.navegacion a:hover {
+    color: #5bc0de;
+}
+
+/* Productos */
+.productos {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 50px;
+    text-align: center;
+}
+
+.productos h2 {
+    margin-bottom: 30px;
+    font-size: 1.3em;
+    color: #333;
+}
+
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.tarjeta-producto {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.tarjeta-producto img {
+    max-width: 100%;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.tarjeta-producto h3 {
+    font-size: 1em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.tarjeta-producto p {
+    font-size: 0.85em;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.precio {
+    font-weight: bold;
+    color: #2980b9;
+    font-size: 1em;
+    margin-bottom: 12px;
+}
+
+.btn-mas {
+    background-color: #0275d8;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85em;
+}
+
+.btn-mas:hover {
+    background-color: #025aa5;
+}
+
+/* Sección Contacto */
+.contacto-seccion {
+    background-color: #e8f0f5;
+    text-align: center;
+    padding: 30px 20px;
+    color: #333;
+}
+
+.contacto-seccion h2 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.contacto-seccion p {
+    font-size: 0.9em;
+    margin: 5px 0;
+}
+
+/* Pie de página */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.85em;
+}
+.slider{
+    width: 100%;
+    max-width: 1900px;
+    margin: auto;
+    overflow: hidden;
+}
+.slides{
+    display: flex;
+    animation: slide 20s infinite;
+}
+.slides img{
+    width: 100%;
+    height: 400px;
+}
+@keyframes slide {
+    0%{ transform: translateX(0);
+    }
+    33%{ 
+        transform: translateX(-100%);
+    }
+    66%{
+        transform: translateX(-200%);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}
+.bienvenida {
+    text-align: center;
+    background-color: #e8f0f5;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.bienvenida h1 {
+    color: #2980b9;
+    font-size: 1.3em;
+    margin-bottom: 5px;
+}
+
+.bienvenida p {
+    color: #555;
+    font-size: 0.95em;
+}
+form {
+    background-color: rgb(74, 170, 168);
+    width: 350px;
+    padding: 20px;
+    margin: 30px auto;
+    border-radius: 10px; /* arreglé aquí: era border: 10px; que no hace nada */
+}
+
+h2 {
+    text-align: center;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 4px;
+}
+
+label {
+    color: #fff;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+button {
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+    padding: 10px;
+    border: none;
+    width: 100%; /* cambié a 100% para que se vean mejor */
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: blue;
+}.contenedor-servicios {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.contenedor-servicios h1 {
+    text-align: center;
+    color: #2b2b2b;
+    margin-bottom: 40px;
+    font-size: 1.8em;
+}
+
+.servicio {
+    background: white;
+    border-left: 4px solid #4aaaa8;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.servicio h2 {
+    color: #4aaaa8;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.servicio ul {
+    margin-left: 20px;
+}
+
+.servicio li {
+    margin: 10px 0;
+    color: #555;
+    line-height: 1.6;
+}
+.contenedor-servicios {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.contenedor-servicios h1 {
+    text-align: center;
+    color: #2b2b2b;
+    margin-bottom: 40px;
+    font-size: 1.8em;
+}
+
+.servicio {
+    background: white;
+    border-left: 4px solid #4aaaa8;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.servicio h2 {
+    color: #4aaaa8;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.servicio ul {
+    margin-left: 20px;
+}
+
+.servicio li {
+    margin: 10px 0;
+    color: #555;
+    line-height: 1.6;
+}
+.contenedor-nosotros {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.contenedor-nosotros h2 {
+    color: #2980b9;
+    font-size: 1.3em;
+    margin: 30px 0 10px;
+}
+
+.contenedor-nosotros p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.contenedor-nosotros ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contenedor-nosotros li {
+    color: #555;
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #2b2b2b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
